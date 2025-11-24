@@ -178,8 +178,8 @@
     <main>
         <section id="home">
             <div id="hero">
-                [cite_start]<h2>Bridging Communication Gaps with Intelligent Translation</h2> [cite: 4, 12]
-                [cite_start]<p>We propose a Text to Sign Language Image Animation Generation System that facilitates inclusive communication by converting text or voice inputs into animated sign language representations[cite: 5]. [cite_start]This system is enhanced with **multimodal interaction** and **emotion-aware feedback** for a natural and empathetic experience[cite: 13].</p>
+                <h2>Bridging Communication Gaps with Intelligent Translation</h2>
+                [cite_start]<p>We propose a Text to Sign Language Image Animation Generation System that facilitates inclusive communication by converting text or voice inputs into animated sign language representations[cite: 5]. [cite_start]This system is enhanced with **multimodal interaction** [cite: 1, 13] [cite_start]and **emotion-aware feedback** [cite: 13] [cite_start]for a natural, responsive, and empathetic experience[cite: 13].</p>
                 <a href="#demo" class="cta-button">Start Communication</a>
             </div>
         </section>
@@ -190,7 +190,7 @@
             
             <div class="input-area">
                 <textarea id="text-input" placeholder="Type your message here..." rows="4"></textarea>
-                <button id="voice-input-btn">🎤 Use Voice Input (Speech Recognition)</button>
+                [cite_start]<button id="voice-input-btn">🎤 Use Voice Input (Speech Recognition) [cite: 70]</button>
             </div>
 
             <button id="translate-btn">Translate to Sign Language</button>
@@ -205,21 +205,21 @@
             
             <section id="reverse-feature">
                 <h3>Reverse Translation Supported</h3>
-                [cite_start]<p>The system also supports **reverse translation**—interpreting sign language inputs (via camera/sensor [cite: 135][cite_start]) into voice and text outputs[cite: 6, 138]. [cite_start]This uses real-time gesture recognition and emotion detection via facial expression[cite: 145, 146].</p>
+                [cite_start]<p>The system also supports **reverse translation**—interpreting sign language inputs into voice and text outputs[cite: 6]. [cite_start]This involves real-time gesture recognition using computer vision (e.g., MediaPipe, OpenPose) [cite: 145] [cite_start]and emotion detection using facial expression and gesture dynamics[cite: 146].</p>
             </section>
         </section>
 
         <section id="about" class="container">
             <h2>📖 About the Project</h2>
-            [cite_start]<p>Communication between hearing and speech-impaired individuals and the general public remains a critical challenge due to language modality gaps[cite: 4]. [cite_start]Traditional text or voice-based systems often lack emotional context, real-time responsiveness, and multimodal input capabilities[cite: 126].</p>
+            [cite_start]<p>Communication between hearing and speech-impaired individuals and the general public remains a critical challenge due to language modality gaps[cite: 4, 124]. [cite_start]This project aims to address the social exclusion and communication barriers faced by the deaf and hard-of-hearing communities[cite: 11, 125].</p>
 
-            <h3>🎯 Primary Objectives</h3>
-            [cite_start]<p>The main objective is to develop an intelligent, interactive system that translates written text into accurate, animated sign language representations, enhanced with emotional context and multimodal input capabilities[cite: 68].</p>
+            [cite_start]<h3>🎯 Primary Objectives [cite: 68]</h3>
+            <p>The main objective is to develop an intelligent, interactive system that translates written text into accurate, animated sign language representations, enhanced with emotional context and multimodal input capabilities.</p>
             <ul>
-                [cite_start]<li>To develop a **Voice-to-Text Conversion** module that accurately converts human speech into text using ASR[cite: 92, 93].</li>
-                [cite_start]<li>To incorporate an **Emotion Detection System** analyzing vocal tone, pitch, or text sentiment[cite: 97].</li>
-                [cite_start]<li>To perform **Natural Language Processing (NLP)** to translate spoken text into **Sign Language Gloss** (e.g., Spoken: “I am going to the hospital.” → Gloss: “I GO HOSPITAL”)[cite: 101, 104].</li>
-                [cite_start]<li>To map Gloss to a **Sign Language Database** to generate a 3D/2D animation of a sign language gesture, applying facial expressions based on detected emotion[cite: 105, 109].</li>
+                [cite_start]<li>To develop a **Voice-to-Text Conversion** module (Speech Recognition) that accurately converts human speech into text using Automatic Speech Recognition (ASR)[cite: 92, 93].</li>
+                [cite_start]<li>To incorporate an **Emotion Detection System** analyzing vocal tone, pitch, or text sentiment[cite: 97, 98].</li>
+                [cite_start]<li>To perform **Natural Language Processing (NLP)** [cite: 100] [cite_start]to translate spoken text into **Sign Language Gloss** [cite: 101] [cite_start](e.g., Spoken: “I am going to the hospital.” → Gloss: “I GO HOSPITAL” [cite: 103, 104]).</li>
+                [cite_start]<li>To map Gloss to a **Sign Language Database** to generate a 3D/2D animation of a sign language gesture, applying facial expressions and movement speed based on detected emotion[cite: 106, 107, 109].</li>
             </ul>
         </section>
 
@@ -233,24 +233,24 @@
             <h3>Modular Architecture Components</h3>
             <ol>
                 <li>
-                    <h4>Input Module</h4>
-                    [cite_start]<p>Handles **Text Input**, **Voice Input** (using STT engines like Google STT, Whisper [cite: 167][cite_start]), and optional **Visual Input** to capture facial expressions or gestures[cite: 168].</p>
+                    [cite_start]<h4>Input Module [cite: 164]</h4>
+                    [cite_start]<p>Handles multiple types of user input [cite: 165][cite_start]: **Text Input** [cite: 166][cite_start], **Voice Input** (using Speech-to-Text engines like Google STT, Whisper) [cite: 167][cite_start], and optional **Visual Input** to capture facial expressions or gestures[cite: 168].</p>
                 </li>
                 <li>
-                    <h4>Natural Language Processing (NLP) Module</h4>
-                    [cite_start]<p>Processes text using Tokenization, Parsing, and Semantic Analysis[cite: 170, 173]. [cite_start]Key function: **Sign Language Grammar Conversion** (translates text grammar into a sign-compatible structure)[cite: 174].</p>
+                    [cite_start]<h4>Natural Language Processing (NLP) Module [cite: 169]</h4>
+                    [cite_start]<p>Processes text using **Tokenization & Parsing** [cite: 171][cite_start], **Part-of-Speech (POS) Tagging** [cite: 172][cite_start], and **Semantic Analysis**[cite: 173]. [cite_start]Key function: **Sign Language Grammar Conversion** (translates text grammar into a sign-compatible structure)[cite: 174].</p>
                 </li>
                 <li>
-                    <h4>Emotion Detection Module</h4>
-                    [cite_start]<p>Extracts emotional context from **Text** (sentiment analysis, e.g., BERT [cite: 177][cite_start]), **Voice** (tone, pitch, tempo [cite: 178][cite_start]), or **Facial Expressions** (using computer vision like CNNs/MediaPipe [cite: 179]).</p>
+                    [cite_start]<h4>Emotion Detection Module [cite: 175]</h4>
+                    [cite_start]<p>Extracts emotional context from **Text** (Sentiment analysis, e.g., BERT, RoBERTa) [cite: 177, 230][cite_start], **Voice** (tone, pitch, tempo) [cite: 178][cite_start], or **Facial Expressions** (using computer vision like CNNs, OpenCV, or MediaPipe)[cite: 179].</p>
                 </li>
                 <li>
-                    <h4>Animation Generator Module</h4>
-                    [cite_start]<p>Uses a **Sign Language Dictionary** and an **Animation Renderer** to create a sequence of signs[cite: 182, 183]. [cite_start]**Emotion Integration** modifies facial expression or body posture to reflect the detected emotion[cite: 184].</p>
+                    [cite_start]<h4>Animation Generator Module [cite: 180]</h4>
+                    [cite_start]<p>Uses a **Sign Language Dictionary** [cite: 182] [cite_start]and an **Animation Renderer** [cite: 183] to create a sequence of signs. [cite_start]**Emotion Integration** modifies facial expression or body posture in animation to reflect the detected emotion[cite: 184].</p>
                 </li>
                 <li>
-                    <h4>Output Module</h4>
-                    [cite_start]<p>Delivers the final visual output as a **Sign Animation Display** with emotion-aware enhancements[cite: 187, 188].</p>
+                    [cite_start]<h4>Output Module [cite: 185]</h4>
+                    [cite_start]<p>Delivers the final visual output as a **Sign Animation Display** [cite: 187] [cite_start]with **Emotion-aware Enhancements** [cite: 188] [cite_start]and allows for a **Feedback Loop** (confirm, correct, or repeat)[cite: 189].</p>
                 </li>
             </ol>
         </section>
