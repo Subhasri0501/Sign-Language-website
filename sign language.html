@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice/Text to Sign Language Animation System</title>
+    <style>
+        /* CSS is included here for simplicity in a single file structure */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #c9e0ff;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .container {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            scroll-margin-top: 100px; /* Offset for sticky header */
+        }
+
+        h2, h3, h4 {
+            color: #007bff;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        #hero {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #e9f0f8;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #28a745;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #218838;
+        }
+
+        .input-area, .output-area {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        #text-input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        #translate-btn, #voice-input-btn {
+            background-color: #ffc107;
+            color: #333;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 10px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        #translate-btn:hover, #voice-input-btn:hover {
+            background-color: #e0a800;
+        }
+
+        #animation-display {
+            min-height: 150px;
+            background-color: #f8f9fa;
+            border: 2px dashed #007bff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 10px;
+            color: #6c757d;
+        }
+
+        .emotion-feedback {
+            text-align: center;
+            margin-top: 10px;
+            font-weight: bold;
+            color: #dc3545;
+        }
+
+        ol, ul {
+            padding-left: 20px;
+        }
+
+        ol li, ul li {
+            margin-bottom: 10px;
+        }
+
+        .flowchart-image {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #343a40;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🗣️ Text to Sign Language Image Animation System</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Project</a>
+            <a href="#architecture">System Working</a>
+            <a href="#demo">Try Demo</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <div id="hero">
+                [cite_start]<h2>Bridging Communication Gaps with Intelligent Translation</h2> [cite: 4, 12]
+                [cite_start]<p>We propose a Text to Sign Language Image Animation Generation System that facilitates inclusive communication by converting text or voice inputs into animated sign language representations[cite: 5]. [cite_start]This system is enhanced with **multimodal interaction** and **emotion-aware feedback** for a natural and empathetic experience[cite: 13].</p>
+                <a href="#demo" class="cta-button">Start Communication</a>
+            </div>
+        </section>
+
+        <section id="demo" class="container">
+            <h2>Live Demonstration (Prototype)</h2>
+            <p>Convert your voice or text into expressive sign language animation!</p>
+            
+            <div class="input-area">
+                <textarea id="text-input" placeholder="Type your message here..." rows="4"></textarea>
+                <button id="voice-input-btn">🎤 Use Voice Input (Speech Recognition)</button>
+            </div>
+
+            <button id="translate-btn">Translate to Sign Language</button>
+
+            <div class="output-area">
+                <h3>Sign Language Animation Output</h3>
+                [cite_start]<div id="animation-display">[Placeholder for Generated Sign Language Animation/Image Sequence, reflecting both linguistic meaning and emotional tone [cite: 121]]</div>
+                [cite_start]<p class="emotion-feedback">Emotion Detected: [Placeholder for Emotion (e.g., Happy, Sad, Angry) [cite: 90]]</p>
+            </div>
+            
+            <hr>
+            
+            <section id="reverse-feature">
+                <h3>Reverse Translation Supported</h3>
+                [cite_start]<p>The system also supports **reverse translation**—interpreting sign language inputs (via camera/sensor [cite: 135][cite_start]) into voice and text outputs[cite: 6, 138]. [cite_start]This uses real-time gesture recognition and emotion detection via facial expression[cite: 145, 146].</p>
+            </section>
+        </section>
+
+        <section id="about" class="container">
+            <h2>📖 About the Project</h2>
+            [cite_start]<p>Communication between hearing and speech-impaired individuals and the general public remains a critical challenge due to language modality gaps[cite: 4]. [cite_start]Traditional text or voice-based systems often lack emotional context, real-time responsiveness, and multimodal input capabilities[cite: 126].</p>
+
+            <h3>🎯 Primary Objectives</h3>
+            [cite_start]<p>The main objective is to develop an intelligent, interactive system that translates written text into accurate, animated sign language representations, enhanced with emotional context and multimodal input capabilities[cite: 68].</p>
+            <ul>
+                [cite_start]<li>To develop a **Voice-to-Text Conversion** module that accurately converts human speech into text using ASR[cite: 92, 93].</li>
+                [cite_start]<li>To incorporate an **Emotion Detection System** analyzing vocal tone, pitch, or text sentiment[cite: 97].</li>
+                [cite_start]<li>To perform **Natural Language Processing (NLP)** to translate spoken text into **Sign Language Gloss** (e.g., Spoken: “I am going to the hospital.” → Gloss: “I GO HOSPITAL”)[cite: 101, 104].</li>
+                [cite_start]<li>To map Gloss to a **Sign Language Database** to generate a 3D/2D animation of a sign language gesture, applying facial expressions based on detected emotion[cite: 105, 109].</li>
+            </ul>
+        </section>
+
+        <section id="architecture" class="container">
+            <h2>⚙️ System Architecture & Working</h2>
+            [cite_start]<p>The system comprises several interlinked modules that handle input processing, translation, emotion detection, animation generation, and user feedback[cite: 163].</p>
+
+            <div class="flowchart-image"><p>Fig. 1. [cite_start]Flow Chart [cite: 214]</p>
+            </div>
+
+            <h3>Modular Architecture Components</h3>
+            <ol>
+                <li>
+                    <h4>Input Module</h4>
+                    [cite_start]<p>Handles **Text Input**, **Voice Input** (using STT engines like Google STT, Whisper [cite: 167][cite_start]), and optional **Visual Input** to capture facial expressions or gestures[cite: 168].</p>
+                </li>
+                <li>
+                    <h4>Natural Language Processing (NLP) Module</h4>
+                    [cite_start]<p>Processes text using Tokenization, Parsing, and Semantic Analysis[cite: 170, 173]. [cite_start]Key function: **Sign Language Grammar Conversion** (translates text grammar into a sign-compatible structure)[cite: 174].</p>
+                </li>
+                <li>
+                    <h4>Emotion Detection Module</h4>
+                    [cite_start]<p>Extracts emotional context from **Text** (sentiment analysis, e.g., BERT [cite: 177][cite_start]), **Voice** (tone, pitch, tempo [cite: 178][cite_start]), or **Facial Expressions** (using computer vision like CNNs/MediaPipe [cite: 179]).</p>
+                </li>
+                <li>
+                    <h4>Animation Generator Module</h4>
+                    [cite_start]<p>Uses a **Sign Language Dictionary** and an **Animation Renderer** to create a sequence of signs[cite: 182, 183]. [cite_start]**Emotion Integration** modifies facial expression or body posture to reflect the detected emotion[cite: 184].</p>
+                </li>
+                <li>
+                    <h4>Output Module</h4>
+                    [cite_start]<p>Delivers the final visual output as a **Sign Animation Display** with emotion-aware enhancements[cite: 187, 188].</p>
+                </li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sign Language Animation Project | Developed for Inclusive Technology | Student Project</p>
+    </footer>
+</body>
+</html>
